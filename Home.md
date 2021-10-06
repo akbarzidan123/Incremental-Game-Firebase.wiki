@@ -54,9 +54,9 @@ Membuat panel khusus untuk menyimpan tombol upgrade. Tombol ini dibuat dengan fi
 Membuat panel baru khusus untuk menyimpan tombol upgrade. Panel ini sangat berfungsi untuk memisahkan antara tap-area dengan upgrade resource.
 
 ## 4 Technical Design
-## 4.1	Class Diagram
+### 4.1	Class Diagram
 
-## 4.2	Activity Diagram
+### 4.2	Activity Diagram
 [Activity diagram](https://drive.google.com/file/d/1KV_Tk6fxJVUxXJz0ii2AQMmWYNtsx1m6/view?usp=sharing)
 
 ## 5 Administrative Data

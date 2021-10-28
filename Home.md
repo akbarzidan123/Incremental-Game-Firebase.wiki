@@ -31,6 +31,11 @@ RAM:  512MB
 
 ### 2.2	Tools Used
 [Tools Used](https://drive.google.com/file/d/1FuipykZkwZjXpA_1VoGEWDbIZfJCFjo9/view?usp=sharing)
+| Users  | Tool              | Use       | 
+| ------ |:-----------------:|:---------:|
+| Zidan  | Unity             | 2018.3.3f1| 
+| Zidan  | Firebase_Unity_SDK| 8.3.0     |
+
 
 ### 2.3	Engines & Middleware
 Game ini dibuat menggunakan Unity2D Engine. Komponen button, tap area pada game ini juga menggunakan fitur Object pada unity untuk mempermudah pekerjaan.

@@ -3,6 +3,12 @@
 
 ### Content version history
 [Content Version History](https://drive.google.com/file/d/1BAknUgGQeznEz43n7n8LagmseYMqzxzA/view?usp=sharing)
+| Time        | Ver  | Author| Changes                     |
+| ------------|:----:|:-----:|----------------------------:|
+| 12-09-2021  | V1.0 | Zidan | Impelentasi incremental game|
+| 30-09-2021  | V1.1 | Zidan | Implementasi local save     |
+| 1-10-2021   | V1.2 | Zidan | Impelentasi cloud save      |
+
 
 ## 1 Introduction
 Incremental Game merupakan sebuah game “Tap-Tap” yang mengharuskan player untuk men-tap sebuah area agar player tersebut mendapatkan gold. Game ini bisa disimpan secara local/cloud

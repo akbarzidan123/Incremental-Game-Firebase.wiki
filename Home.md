@@ -70,7 +70,7 @@ Membuat panel baru khusus untuk menyimpan tombol upgrade. Panel ini sangat berfu
 
 ## 4 Technical Design
 ### 4.1	Class Diagram
-[Class diagram](https://drive.google.com/file/d/178VHsIlxCMv5QnB-EBozPU-hLiAcjFNL/view?usp=sharing)
+[Class diagram](https://github.com/akbarzidan123/Incremental-Game-Firebase/blob/main/activity_rev.png)
 
 ### 4.2	Activity Diagram
 [Activity diagram](https://drive.google.com/file/d/1GJmDYbf9-4gSnMr0iZOCjeJHHRyZRWKJ/view?usp=sharing)

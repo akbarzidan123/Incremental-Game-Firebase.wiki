@@ -2,7 +2,6 @@
 ## Incremental Game FireBase
 
 ### Content version history
-[Content Version History](https://drive.google.com/file/d/1BAknUgGQeznEz43n7n8LagmseYMqzxzA/view?usp=sharing)
 | Time        | Ver  | Author| Changes                     |
 | ----------- |:----:|:-----:|-----------------------------|
 | 12-09-2021  | V1.0 | Zidan | Impelentasi incremental game|
@@ -30,7 +29,6 @@ Platform/OS: Android 4.1 API level 16
 RAM:  512MB
 
 ### 2.2	Tools Used
-[Tools Used](https://drive.google.com/file/d/1FuipykZkwZjXpA_1VoGEWDbIZfJCFjo9/view?usp=sharing)
 | Users  | Tool              | Use       | 
 | ------ |:-----------------:|:---------:|
 | Zidan  | Unity             | 2018.3.3f1| 
@@ -41,11 +39,17 @@ RAM:  512MB
 Game ini dibuat menggunakan Unity2D Engine. Komponen button, tap area pada game ini juga menggunakan fitur Object pada unity untuk mempermudah pekerjaan.
 
 ### 2.4	File Format
-[File Format](https://drive.google.com/file/d/1p4FvZRv3hox_BLYkPhg2pybBNXP22DOa/view?usp=sharing)
+|        |      |             | 
+| ------ |:----:|:-----------:|
+| Assets | .png | Gambar/Icon | 
+| Code   | .cs  | Script Game |
 
 ### 2.5	Technical Code
 ### 2.5.1 Technical specification
-[Technical Specification](https://drive.google.com/file/d/1MfsJWtz1XEFws2NTJqXBIHb8VKHuAZ91/view?usp=sharing)
+|                      |                |
+| -------------------- |:--------------:|
+| PlatForm             | Andorid Mobile |
+| Programming Language | C#             |
 
 ## 3 Technical Feature
 ### 3.1	Tap-Area

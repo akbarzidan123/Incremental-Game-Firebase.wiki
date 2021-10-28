@@ -70,7 +70,9 @@ Membuat panel baru khusus untuk menyimpan tombol upgrade. Panel ini sangat berfu
 
 ## 4 Technical Design
 ### 4.1	Class Diagram
-[Class diagram](https://drive.google.com/file/d/178VHsIlxCMv5QnB-EBozPU-hLiAcjFNL/view?usp=sharing)
+Inline-style: 
+![alt text](https://drive.google.com/file/d/178VHsIlxCMv5QnB-EBozPU-hLiAcjFNL/view?usp=sharing "Class diagram")
+
 ### 4.2	Activity Diagram
 [Activity diagram](https://drive.google.com/file/d/1KV_Tk6fxJVUxXJz0ii2AQMmWYNtsx1m6/view?usp=sharing)
 
